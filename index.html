@@ -84,6 +84,32 @@
     <div class="container">
         <h2 class="section-title reveal"> Some Featured <span class="accent">Projects</span></h2>
         <div class="projects-grid">
+
+             <article class="project-card reveal">
+                <div class="card-image">
+                    <img src="report.png" alt="Fleet_report">
+                    <div class="card-actions">
+                        <a href="#" target="_blank" title="View Code"><i class="fab fa-github"></i></a>
+                        <a href="https://fleet-report.vercel.app/" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="project-title">Fleet Report Analytics System With AI</h3>
+                    <p class="project-desc">
+              The Fleet Report Analytics System with AI is a web-based platform that 
+              leverages Google Sheets to track and optimize fleet operations in real time. 
+              It analyzes trips, net profit, vehicle utilization, driver and fleet manager performance,
+               and brand profit share to generate actionable insights for smarter decision-making.
+                    </p>
+                    <ul class="tech-stack">
+                        <li>React</li>
+                        <li>Nodejs</li>
+                        <li>MySQL</li>
+                    </ul>
+                </div>
+            </article>
+
+
             
             <article class="project-card reveal">
                 <div class="card-image">
@@ -253,8 +279,7 @@ Development Programming Courses.</p>
 const form = document.getElementById("contact-form");
 
 form.addEventListener("submit", async (e) => {
-  e.preventDefault(); // Prevent page reload
-
+  e.preventDefault(); 
   const data = {
     name: form.name.value,
     email: form.email.value,
@@ -272,13 +297,13 @@ form.addEventListener("submit", async (e) => {
     });
 
     if (response.ok) {
-      alert("✅ Message sent successfully!");
+      alert("Message sent successfully!");
       form.reset();
     } else {
-      alert("❌ Failed to send message. Please try again.");
+      alert("Failed to send message. Please try again.");
     }
   } catch (error) {
-    alert("❌ Error sending message. Please check your connection.");
+    alert("Error sending message. Please check your connection.");
     console.error(error);
   }
 });
